@@ -2,9 +2,9 @@
 
 In Liquid Shplait a function’s type can say “the result is at least as large as the input.” A caller can then use that fact without looking inside the function. A natural question is; what if the function making the call is the one that made the promise (i.e. recursion)? In this project I modeled first-order functions on integers and set out to prove two things.
 
-** (1) Refinement soundness:** Prove that if each function body meets its proof obligations and I call a function on inputs satisfying its precondition execution avoids runtime errors and every return satisfies the promised refinement. (Notably this is a partial correctness result. A recursive call can run forever.) [`function_sound`](LiquidShplait/Core.lean#L303)
+**(1) Refinement soundness:** Prove that if each function body meets its proof obligations and I call a function on inputs satisfying its precondition execution avoids runtime errors and every return satisfies the promised refinement. (Notably this is a partial correctness result. A recursive call can run forever.) [`function_sound`](LiquidShplait/Core.lean#L303)
 
-** (2) Soundness of verification-condition generation:** Write the generator in Lean then prove that if its formulas are valid for every function body they supply the obligations the first proof needs. [Generator](LiquidShplait/RecursiveVC.lean#L20) · [`validBodies_toCore`](LiquidShplait/RecursiveVC.lean#L176)
+**(2) Soundness of verification-condition generation:** Write the generator in Lean then prove that if its formulas are valid for every function body they supply the obligations the first proof needs. [Generator](LiquidShplait/RecursiveVC.lean#L20) · [`validBodies_toCore`](LiquidShplait/RecursiveVC.lean#L176)
 
 <br>
 
