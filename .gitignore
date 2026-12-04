@@ -1,0 +1,8 @@
+/.lake/
+.DS_Store
+/Presentation.pptx
+/logs/*
+!/logs/verification.json
+!/logs/checked-sources.json
+!/logs/axioms.txt
+!/logs/demo.txt

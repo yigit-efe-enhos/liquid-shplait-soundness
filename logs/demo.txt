@@ -1,0 +1,8 @@
+$ lake env lean --run Demo.lean
+Generated body obligation for double with n ≥ 0 and result = 2*n
+(forall ((v0 Int)) (=> (<= 0 v0) (and (=> (<= v0 0) (= 0 (* 2 v0))) (=> (not (<= v0 0)) (and (<= 0 (- v0 1)) (forall ((v1 Int)) (=> (= v1 (* 2 (- v0 1))) (= (+ v1 2) (* 2 v0)))))))))
+Core execution of double(4) at fuel 10 gives LiquidShplait.Outcome.done [] (LiquidShplait.Value.int 8)
+Generated obligation for the claim double(4) = 7
+(and (<= 0 4) (forall ((v0 Int)) (=> (= v0 (* 2 4)) (= v0 7))))
+
+EXIT_CODE=0

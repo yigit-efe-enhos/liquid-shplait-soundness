@@ -1,0 +1,44 @@
+{
+  "checked_at_utc": "2026-12-04T00:37:38.658630+00:00",
+  "toolchain": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "checks": [
+    {
+      "check": "toolchain",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "clean",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "build",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "demo",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "axioms",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "reject-false",
+      "exit_code": 1,
+      "passed": true
+    }
+  ],
+  "lean_files": 10,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorem_audits": 53,
+  "source_marker_scan_passed": true
+}

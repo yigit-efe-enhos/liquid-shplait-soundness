@@ -1,0 +1,12 @@
+{
+  "Audit.lean": "e2dd87fa32f1247f55ecd588e868f2d5f60fba31ad6843eebb80af4ba2ae8b37",
+  "Demo.lean": "709a47aaab9925eaa4dda37c2f7b47b4b06b1e880111f39389043795d823f970",
+  "LiquidShplait/Core.lean": "4b96d05f8c154ff8c8159ad0cfe819d5009d60a520cc4528818f4d138b31f9fa",
+  "LiquidShplait/RecursiveExamples.lean": "d60051828a1335c380b990f598447851bdeb1996ae8ad193b8ec83a3f9cccfe0",
+  "LiquidShplait/RecursiveExport.lean": "1e70cd275e333d0c5e9f6b2a047a81311d86ae8a3c184490e83a35fae9354582",
+  "LiquidShplait/RecursiveFrontend.lean": "87078769b8c7b1c97f75e2fc5bf184739aac6609949ff4f31f2843e88c1b008c",
+  "LiquidShplait/RecursiveLogic.lean": "70e8e5aa2caa83bf6bba297f1b4ab42ee77613106db1115151505bf9915361d2",
+  "LiquidShplait/RecursiveSemantics.lean": "6b61afb30b4a24de6f7618dafdf0b62b0fa37c920140af11761524210641ab63",
+  "LiquidShplait/RecursiveVC.lean": "99b48b4918302fd1751c9d750bb0340d3c52ef804fa4a74d4613f26dd8f76b27",
+  "LiquidShplait.lean": "1c9fda5dcd6083e988a620a10965c623957ca4d9b5b043a3114cf6f451078b2b"
+}

@@ -1,0 +1,6 @@
+name = "liquid_shplait_lean"
+version = "0.2.0"
+defaultTargets = ["LiquidShplait"]
+
+[[lean_lib]]
+name = "LiquidShplait"
