@@ -1,5 +1,7 @@
 # Formalization of Liquid Shplait’s recursive integer fragment in Lean 4
 
+**Public repository:** https://github.com/yigit-efe-enhos/liquid-shplait-soundness
+
 In Liquid Shplait a function’s type can say “the result is at least as large as the input.” A caller can then use that fact without looking inside the function. A natural question is; what if the function making the call is the one that made the promise (i.e. recursion)? In this project I modeled first-order functions on integers and set out to prove two things.
 
 **(1) Refinement soundness:** Prove that if each function body meets its proof obligations and I call a function on inputs satisfying its precondition execution avoids runtime errors and every return satisfies the promised refinement. (Notably this is a partial correctness result. A recursive call can run forever.) [`function_sound`](LiquidShplait/Core.lean#L303)
